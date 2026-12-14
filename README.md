@@ -154,4 +154,4 @@ python train_model.py --data your_data.csv
 
 ## ⚠️ Limitations
 
-- **SMS, not full emails.** The dataset contains short text messages. here before submitting.
+**SMS, not full emails.** The dataset contains short text messages. Real emails are longer...
